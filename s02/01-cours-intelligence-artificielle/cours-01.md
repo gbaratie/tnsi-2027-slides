@@ -2,7 +2,7 @@
 
 **Rôle :** notes de cours à lire en complément de la présentation.
 **Public :** M2 MIAGE, TNSI, Dauphine–PSL.
-**Séance :** S2, 9 mars 2027 ; 65 minutes d’apports IA dans le déroulé documentaire.
+**Séance :** S2, 9 mars 2027 ; 45 minutes d’apports IA dans le déroulé documentaire ; toutes les slides restent disponibles, l’enseignant choisit celles qu’il passe.
 **Statut :** support préparé le 16 novembre 2026 ; références évolutives à réactualiser avant diffusion.
 **Projection :** [slides 1–42](slides.html), [synthèse finale 48](slides.html#slide-48) ; approfondissements facultatifs 43–47. Les activités d’architecture et le TP gardent leurs créneaux séparés.
 
